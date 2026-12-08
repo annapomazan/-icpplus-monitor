@@ -32,20 +32,20 @@
       "procedure_name": "POLICÍA - UCRANIA : SOLICITUD PROTECCIÓN TEMPORAL DESPLAZADOS",
       "status": "error",
       "url": null,
-      "last_check": "2026-12-08T07:24:52+00:00",
+      "last_check": "2026-12-08T19:41:27+00:00",
       "logs": [
-        "[07:24:10] Opening ICPPLUS home page...",
-        "[07:24:32] Selecting province 'Alicante'...",
-        "[07:24:52] Province select failed with Select(): Message: \nStacktrace:\n#0 0x62a808f3c08a <unknown>\n#1 0x62a80872f935 <unknown>\n#2 0x62a808770dd1 <unknown>\n#3 0x62a808770fc1 <unknown>\n#4 0x62a8087af464 <unknown>\n#5 0x62a8087adae3 <unknown>\n#6 0x62a8087ad3f1 <unknown>\n#7 0x62a808767c27 <unknown>\n#8 0x62a808766f3e <unknown>\n#9 0x62a808767a11 <unknown>\n#10 0x62a808efda3c <unknown>\n#11 0x62a808efc27b <unknown>\n#12 0x62a808ee6f25 <unknown>\n#13 0x62a808efceaa <unknown>\n#14 0x62a808ecf3e9 <unknown>\n#15 0x62a808f25758 <unknown>\n#16 0x62a808f258f5 <unknown>\n#17 0x62a808f3a922 <unknown>\n#18 0x71468f4abdeb <unknown>\n#19 0x71468f53f4dc <unknown>\n. Trying direct option click fallback...",
-        "[07:24:52] Saved debug screenshot to /home/runner/work/-icpplus-monitor/-icpplus-monitor/debug_screenshot.png",
-        "[07:24:52] Saved debug page source to /home/runner/work/-icpplus-monitor/-icpplus-monitor/debug_screenshot.html",
-        "[07:24:52] Current URL at failure: https://mptmd.sede.gob.es/pagina?id=Extranjeria-cita-previa-extranjeria",
-        "[07:24:52] Browser/WebDriver error: Message: \nStacktrace:\n#0 0x62a808f3c08a <unknown>\n#1 0x62a80872f935 <unknown>\n#2 0x62a808770dd1 <unknown>\n#3 0x62a808770fc1 <unknown>\n#4 0x62a8087af464 <unknown>\n#5 0x62a8087adae3 <unknown>\n#6 0x62a8087ad3f1 <unknown>\n#7 0x62a808767c27 <unknown>\n#8 0x62a808766f3e <unknown>\n#9 0x62a808767a11 <unknown>\n#10 0x62a808efda3c <unknown>\n#11 0x62a808efc27b <unknown>\n#12 0x62a808ee6f25 <unknown>\n#13 0x62a808efceaa <unknown>\n#14 0x62a808ecf3e9 <unknown>\n#15 0x62a808f25758 <unknown>\n#16 0x62a808f258f5 <unknown>\n#17 0x62a808f3a922 <unknown>\n#18 0x71468f4abdeb <unknown>\n#19 0x71468f53f4dc <unknown>\n",
-        "[07:24:52] Saved debug screenshot to /home/runner/work/-icpplus-monitor/-icpplus-monitor/debug_screenshot.png",
-        "[07:24:52] Saved debug page source to /home/runner/work/-icpplus-monitor/-icpplus-monitor/debug_screenshot.html",
-        "[07:24:52] Current URL at failure: https://mptmd.sede.gob.es/pagina?id=Extranjeria-cita-previa-extranjeria"
+        "[19:40:36] Opening ICPPLUS home page...",
+        "[19:41:07] Selecting province 'Alicante'...",
+        "[19:41:27] Province select failed with Select(): Message: \nStacktrace:\n#0 0x58bce41bf08a <unknown>\n#1 0x58bce39b2935 <unknown>\n#2 0x58bce39f3dd1 <unknown>\n#3 0x58bce39f3fc1 <unknown>\n#4 0x58bce3a32464 <unknown>\n#5 0x58bce3a30ae3 <unknown>\n#6 0x58bce3a303f1 <unknown>\n#7 0x58bce39eac27 <unknown>\n#8 0x58bce39e9f3e <unknown>\n#9 0x58bce39eaa11 <unknown>\n#10 0x58bce4180a3c <unknown>\n#11 0x58bce417f27b <unknown>\n#12 0x58bce4169f25 <unknown>\n#13 0x58bce417feaa <unknown>\n#14 0x58bce41523e9 <unknown>\n#15 0x58bce41a8758 <unknown>\n#16 0x58bce41a88f5 <unknown>\n#17 0x58bce41bd922 <unknown>\n#18 0x7780526abdeb <unknown>\n#19 0x77805273f4dc <unknown>\n. Trying direct option click fallback...",
+        "[19:41:27] Saved debug screenshot to /home/runner/work/-icpplus-monitor/-icpplus-monitor/debug_screenshot.png",
+        "[19:41:27] Saved debug page source to /home/runner/work/-icpplus-monitor/-icpplus-monitor/debug_screenshot.html",
+        "[19:41:27] Current URL at failure: https://mptmd.sede.gob.es/pagina?id=Extranjeria-cita-previa-extranjeria",
+        "[19:41:27] Browser/WebDriver error: Message: \nStacktrace:\n#0 0x58bce41bf08a <unknown>\n#1 0x58bce39b2935 <unknown>\n#2 0x58bce39f3dd1 <unknown>\n#3 0x58bce39f3fc1 <unknown>\n#4 0x58bce3a32464 <unknown>\n#5 0x58bce3a30ae3 <unknown>\n#6 0x58bce3a303f1 <unknown>\n#7 0x58bce39eac27 <unknown>\n#8 0x58bce39e9f3e <unknown>\n#9 0x58bce39eaa11 <unknown>\n#10 0x58bce4180a3c <unknown>\n#11 0x58bce417f27b <unknown>\n#12 0x58bce4169f25 <unknown>\n#13 0x58bce417feaa <unknown>\n#14 0x58bce41523e9 <unknown>\n#15 0x58bce41a8758 <unknown>\n#16 0x58bce41a88f5 <unknown>\n#17 0x58bce41bd922 <unknown>\n#18 0x7780526abdeb <unknown>\n#19 0x77805273f4dc <unknown>\n",
+        "[19:41:27] Saved debug screenshot to /home/runner/work/-icpplus-monitor/-icpplus-monitor/debug_screenshot.png",
+        "[19:41:27] Saved debug page source to /home/runner/work/-icpplus-monitor/-icpplus-monitor/debug_screenshot.html",
+        "[19:41:27] Current URL at failure: https://mptmd.sede.gob.es/pagina?id=Extranjeria-cita-previa-extranjeria"
       ]
     }
   },
-  "last_run": "2026-12-08T07:24:54+00:00"
+  "last_run": "2026-12-08T19:41:29+00:00"
 }
